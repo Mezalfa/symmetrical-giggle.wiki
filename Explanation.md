@@ -1,5 +1,15 @@
  
 
-The following code starts the html form. action="/upload" specifies where the form data will be sent. The form is submitted using the POST method. enctype="multipart/form-data" encodes the form data before it is sent to /upload. 
+The following code starts the html form. action="/upload" specifies where the form data will be sent. The form is submitted using the POST method. enctype="multipart/form-data" encodes the form data before it is sent to /upload. <input type="file" name="image" accept="image/*" required> is the file input section. "<input type =file" allows the user to select a file to upload from finder. name = "image" is the reference for the file when it is sent to the server side. When the finder or the local system file pops up, accept="image/*"  filters the file so that only images appear for the user to upload. required> ensures something is uploaded before submitting the form. <button type="submit">Upload Image</button> is the button the user clicks to submit the form and trigger the javascript. <div id="results"></div> creates a div element with the id "results, which is what the javascript uses to display the label detection results.
 
 <img width="527" height="81" alt="Screenshot 2025-11-11 at 12 21 06 PM" src="https://github.com/user-attachments/assets/a48379f7-fc3d-47ce-8a85-b81717e9cb92" />
+
+
+"document.querySelector('form').addEventListener('submit', async (event) =>" is an event listener that is triggered when the user clicks submit. "event.preventDefault()" stops the browser from reloading the page. "const formData = new FormData(event.target)" This creates a FormData object, collects the uploaded image file, encodes it into the multipart/formdata and prepares it for a network request. "const response = await fetch('/upload'" {method: 'POST', body: formData } starts the network request using fetch. It sends the formdata object to /upload. Await pauses until a response is sent back.
+
+<img width="567" height="148" alt="Screenshot 2025-11-11 at 2 23 50 PM" src="https://github.com/user-attachments/assets/dfee12ae-a05d-43ec-aecb-11f720a9320a" />
+
+"const data = await response.json();" parses the response into a json object. "const resultsDiv = document.getElementById('results');" this gets a reference to the "results" container, which is where the labeled objects are displayed.
+
+<img width="825" height="148" alt="Screenshot 2025-11-11 at 2 32 53 PM" src="https://github.com/user-attachments/assets/5a47740e-5594-4f42-bcbc-e92662f8b5c3" />
+
