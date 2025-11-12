@@ -1,4 +1,10 @@
+# **Deployment**
+1. Created a project in google cloud console c
+2. Enabled VisionAPI
+3. Cloned the GitHub repository in cloud shell terminal
+4. Used gcloud app deploy and then gcloud app browse
 
+**## Index.html**
 The following code starts the html form. action="/upload" specifies where the form data will be sent. The form is submitted using the POST method. enctype="multipart/form-data" encodes the form data before it is sent to /upload. <input type="file" name="image" accept="image/*" required> is the file input section. "<input type =file" allows the user to select a file to upload from finder. name = "image" is the reference for the file when it is sent to the server side. When the finder or the local system file pops up, accept="image/*"  filters the file so that only images appear for the user to upload. required> ensures something is uploaded before submitting the form. <button type="submit">Upload Image</button> is the button the user clicks to submit the form and trigger the javascript. <div id="results"></div> creates a div element with the id "results, which is what the javascript uses to display the label detection results.
 
 <img width="527" height="81" alt="Screenshot 2025-11-11 at 12 21 06 PM" src="https://github.com/user-attachments/assets/a48379f7-fc3d-47ce-8a85-b81717e9cb92" />
@@ -12,7 +18,7 @@ The following code starts the html form. action="/upload" specifies where the fo
 
 <img width="825" height="148" alt="Screenshot 2025-11-11 at 2 32 53 PM" src="https://github.com/user-attachments/assets/5a47740e-5594-4f42-bcbc-e92662f8b5c3" />
 
-
+**### Index.js**
 Express is initiated and is assigned to the app variable. The Google Cloud Vision API is imported and "const client = new ImageAnnotatorClient()" creates an instance of the Vision API client. The Multer library is imported and assigned to the upload variable. Multer receives the multipart/form data, processes it and attaches it to the Express request object. "const PORT = process.env.PORT || 8080" sets the port to one that is determined by the cloud, if it is false, the port defaults to 8080. "limits: { fileSize: 5 * 1024 * 1024 }," limits the size of the incoming file.
 
 <img width="559" height="309" alt="Screenshot 2025-11-11 at 7 43 24 PM" src="https://github.com/user-attachments/assets/4de9bdbc-84a6-4735-942b-3e51efd35a67" />
