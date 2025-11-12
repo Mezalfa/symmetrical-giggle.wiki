@@ -9,7 +9,20 @@ The following code starts the html form. action="/upload" specifies where the fo
 
 <img width="567" height="148" alt="Screenshot 2025-11-11 at 2 23 50 PM" src="https://github.com/user-attachments/assets/dfee12ae-a05d-43ec-aecb-11f720a9320a" />
 
-"const data = await response.json();" parses the response into a json object. "const resultsDiv = document.getElementById('results');" this gets a reference to the "results" container, which is where the labeled objects are displayed.
+"const data = await response.json();" parses the response into a json object. "const resultsDiv = document.getElementById('results');" this gets a reference to the "results" div container, which is where the labeled objects are displayed. If the data object returned contains a property named "labels", then "resultsDiv.innerHTML = \<h2>Detected Labels:</h2><ul>${data.labels.map(label =\> \`<li>${label}</li>`).join('')}</ul>`" iterates over the labels and creates a list of strings. If the data.labels condition fails, an error message is displayed.
 
 <img width="825" height="148" alt="Screenshot 2025-11-11 at 2 32 53 PM" src="https://github.com/user-attachments/assets/5a47740e-5594-4f42-bcbc-e92662f8b5c3" />
+
+
+Express is initiated and is assigned to the app variable. The Google Cloud Vision API is imported and "const client = new ImageAnnotatorClient()" creates an instance of the Vision API client. The Multer library is imported and assigned to the upload variable. Multer receives the multipart/form data, processes it and attaches it to the Express request object. "const PORT = process.env.PORT || 8080" sets the port to one that is determined by the cloud, if it is false, the port defaults to 8080. "limits: { fileSize: 5 * 1024 * 1024 }," limits the size of the incoming file.
+
+<img width="559" height="309" alt="Screenshot 2025-11-11 at 7 43 24 PM" src="https://github.com/user-attachments/assets/4de9bdbc-84a6-4735-942b-3e51efd35a67" />
+
+
+ "app.get('/', (req, res) =>" receives the http request and triggers the callback function "res.sendFile(path.join(__dirname, 'public', 'index.html'" finds index.html and sends it back to the browser. 
+
+
+<img width="521" height="293" alt="Screenshot 2025-11-12 at 1 32 49 AM" src="https://github.com/user-attachments/assets/27ff359c-37a6-47f9-810e-42717aaf4327" />
+
+
 
