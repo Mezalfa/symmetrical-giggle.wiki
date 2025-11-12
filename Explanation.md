@@ -1,4 +1,3 @@
- 
 
 The following code starts the html form. action="/upload" specifies where the form data will be sent. The form is submitted using the POST method. enctype="multipart/form-data" encodes the form data before it is sent to /upload. <input type="file" name="image" accept="image/*" required> is the file input section. "<input type =file" allows the user to select a file to upload from finder. name = "image" is the reference for the file when it is sent to the server side. When the finder or the local system file pops up, accept="image/*"  filters the file so that only images appear for the user to upload. required> ensures something is uploaded before submitting the form. <button type="submit">Upload Image</button> is the button the user clicks to submit the form and trigger the javascript. <div id="results"></div> creates a div element with the id "results, which is what the javascript uses to display the label detection results.
 
@@ -19,9 +18,8 @@ Express is initiated and is assigned to the app variable. The Google Cloud Visio
 <img width="559" height="309" alt="Screenshot 2025-11-11 at 7 43 24 PM" src="https://github.com/user-attachments/assets/4de9bdbc-84a6-4735-942b-3e51efd35a67" />
 
 
- "app.get('/', (req, res) =>" receives the http request and triggers the callback function "res.sendFile(path.join(__dirname, 'public', 'index.html'" finds index.html and sends it back to the browser. 
-
-
+ "app.get('/', (req, res) =>" receives the http request and triggers the callback function "res.sendFile(path.join(__dirname, 'public', 'index.html'" finds index.html and sends it back to the browser."app.post('/upload', upload.single('image'), async (req, res)" tells the server to listen for data being submitted via POST to the /upload address. The multer variable upload looks for the "image" file, processes it and attaches to req.file. If the condition req.file fails, an error is sent. In the try block, the server packages the image's content into a structure required by Google cloud. Then the content is sent to google's servers via client.labelDetection. Once the response is sent, the response is assigned to the variable result.
+ 
 <img width="521" height="293" alt="Screenshot 2025-11-12 at 1 32 49 AM" src="https://github.com/user-attachments/assets/27ff359c-37a6-47f9-810e-42717aaf4327" />
 
 
