@@ -23,4 +23,8 @@ Express is initiated and is assigned to the app variable. The Google Cloud Visio
 <img width="521" height="293" alt="Screenshot 2025-11-12 at 1 32 49 AM" src="https://github.com/user-attachments/assets/27ff359c-37a6-47f9-810e-42717aaf4327" />
 
 
+The result object, which was returned from the Vision API, contains an array of labeled objects under the property labelAnnotations.The .map method iterates over the label object and extracts the text string. So a new array named labels is created, containtinly only the text descriptions."res.json({ labels });" creates the json object and sends a response to the client. The catch block triggers if an error occurs and sends an error response to the client.
+
+
+<img width="577" height="116" alt="Screenshot 2025-11-12 at 1 22 09 PM" src="https://github.com/user-attachments/assets/53a1db9a-4c65-4f4c-957c-6aa9a3d0edbe" />
 
