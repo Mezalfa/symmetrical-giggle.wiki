@@ -28,3 +28,5 @@ The result object, which was returned from the Vision API, contains an array of 
 
 <img width="577" height="116" alt="Screenshot 2025-11-12 at 1 22 09 PM" src="https://github.com/user-attachments/assets/53a1db9a-4c65-4f4c-957c-6aa9a3d0edbe" />
 
+
+
