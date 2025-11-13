@@ -35,7 +35,7 @@ The result object, which was returned from the Vision API, contains an array of 
 <img width="577" height="116" alt="Screenshot 2025-11-12 at 1 22 09 PM" src="https://github.com/user-attachments/assets/53a1db9a-4c65-4f4c-957c-6aa9a3d0edbe" />
 
 
-# ****Package.json
-<img width="457" height="358" alt="Screenshot 2025-11-12 at 1 30 26 PM" src="https://github.com/user-attachments/assets/c3cb8ffa-b23e-4f74-a942-4897f44927b5" />
+### ****Package.json
 
+<img width="770" height="366" alt="Screenshot 2025-11-13 at 12 32 58 AM" src="https://github.com/user-attachments/assets/6a6cb0ad-b4d4-433d-91d0-0261cb95d650" />
 
