@@ -35,7 +35,10 @@ The result object, which was returned from the Vision API, contains an array of 
 <img width="577" height="116" alt="Screenshot 2025-11-12 at 1 22 09 PM" src="https://github.com/user-attachments/assets/53a1db9a-4c65-4f4c-957c-6aa9a3d0edbe" />
 
 
-### ****Package.json
+###Package.json
 
 <img width="770" height="366" alt="Screenshot 2025-11-13 at 12 32 58 AM" src="https://github.com/user-attachments/assets/6a6cb0ad-b4d4-433d-91d0-0261cb95d650" />
+
+### app.yaml
+<img width="523" height="49" alt="Screenshot 2025-11-13 at 12 34 11 AM" src="https://github.com/user-attachments/assets/60a3751e-3194-46d6-a334-d7368799112e" />
 
