@@ -1,5 +1,5 @@
 # **Deployment**
-1. Created a project in google cloud console c
+1. Created a project in google cloud console 
 2. Enabled VisionAPI
 3. Cloned the GitHub repository in cloud shell terminal
 4. Used gcloud app deploy and then gcloud app browse
